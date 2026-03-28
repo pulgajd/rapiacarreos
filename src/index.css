@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  /* Los colores de tu Design System */
+  --color-primary: #0e9604;
+  --color-secondary: #4d843f;
+  --color-tertiary: #f7ff16;
+  --color-neutral: #72796c;
+  --color-dark-bg: #121212;
+  --color-dark-card: #1e1e1e;
+  
+  /* Tipografía */
+  --font-plus: "Plus Jakarta Sans", sans-serif;
+  --font-manrope: "Manrope", sans-serif;
+}
+
+body {
+  background-color: var(--color-dark-bg);
+  color: white;
+  font-family: var(--font-manrope);
+}
